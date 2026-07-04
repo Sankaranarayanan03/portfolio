@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sankara Narayanan S – B.Tech IT Student, Full Stack Web Developer & AI Enthusiast. Explore my projects, skills, and journey in software development." />
+  <meta name="keywords" content="Sankara Narayanan, Full Stack Developer, Portfolio, Python, JavaScript, Web Development, SNS College" />
+  <meta name="author" content="Sankara Narayanan S" />
+  <meta property="og:title" content="Sankara Narayanan S | Full Stack Developer Portfolio" />
+  <meta property="og:description" content="B.Tech IT Student | Full Stack Web Developer | AI Enthusiast" />
+  <title>Sankara Narayanan S | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>SN<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#education" id="nav-education">Education</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#projects" id="nav-projects">Projects</a></li>
+        <li><a href="#experience" id="nav-experience">Experience</a></li>
+        <li><a href="#contact" id="nav-contact" class="nav-cta">Contact</a></li>
+        <li>
+          <a href="resume.html" target="_blank" class="nav-resume-btn" id="nav-download-resume">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Resume</span>
+          </a>
+        </li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode" title="Toggle Day / Night mode">
+        <!-- Moon icon (shown in dark mode) -->
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <!-- Sun icon (shown in light mode) -->
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/>
+          <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+          <line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/>
+          <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+        </svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-bg-canvas" id="hero-canvas"></div>
+    <div class="hero-particles" id="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Internships & Opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="gradient-text">Sankara</span><br/>
+          <span class="gradient-text">Narayanan S</span>
+        </h1>
+        <div class="hero-role">
+          <span class="role-prefix">I'm a </span>
+          <span class="typing-text" id="typing-text"></span>
+          <span class="cursor">|</span>
+        </div>
+        <p class="hero-description">
+          Passionate IT student at <strong>SNS College of Engineering</strong>, building real-world 
+          applications with Full Stack Development & AI. Turning ideas into impactful software solutions.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary" id="hero-view-projects">
+            <span>View Projects</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="resume.html" target="_blank" class="btn btn-download" id="hero-download-resume">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn btn-secondary" id="hero-contact-me">
+            <span>Contact Me</span>
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">4+</span>
+            <span class="stat-label">Projects</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">5+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-number">83%</span>
+            <span class="stat-label">Academic Score</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-wrapper">
+          <div class="avatar-glow"></div>
+          <div class="avatar-ring ring-1"></div>
+          <div class="avatar-ring ring-2"></div>
+          <div class="avatar-container">
+            <img src="avatar.jpeg" alt="Sankara Narayanan S" class="avatar-img" id="hero-avatar" />
+          </div>
+          <div class="floating-tag tag-1">
+            <span>🐍</span> Python
+          </div>
+          <div class="floating-tag tag-2">
+            <span>🌐</span> Flask
+          </div>
+          <div class="floating-tag tag-3">
+            <span>💾</span> MySQL
+          </div>
+          <div class="floating-tag tag-4">
+            <span>⚡</span> JavaScript
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to know me</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card">
+          <div class="about-icon-wrap">
+            <div class="about-icon">👨‍💻</div>
+          </div>
+          <h3>Who I Am</h3>
+          <p>Hello! I'm <strong>Sankara Narayanan S</strong>, a B.Tech Information Technology student who enjoys turning ideas into real-world applications. I specialize in developing responsive web applications and solving practical problems.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon-wrap">
+            <div class="about-icon">🎯</div>
+          </div>
+          <h3>My Goal</h3>
+          <p>My objective is to secure a <strong>Software Engineer role</strong> in a leading Product-Based Company where I can build scalable applications, enhance my development skills, and contribute to innovative technology solutions.</p>
+        </div>
+        <div class="about-card glass-card">
+          <div class="about-icon-wrap">
+            <div class="about-icon">💡</div>
+          </div>
+          <h3>My Philosophy</h3>
+          <p>I believe in <strong>learning by building</strong> – every project is an opportunity to grow. I embrace challenges, collaborate with teams, and continuously push the boundaries of what I know.</p>
+        </div>
+        <div class="about-card glass-card about-card-wide">
+          <div class="strengths-grid">
+            <div class="strength-badge"><span>⚡</span> Quick Learner</div>
+            <div class="strength-badge"><span>🧩</span> Problem Solver</div>
+            <div class="strength-badge"><span>🤝</span> Team Player</div>
+            <div class="strength-badge"><span>🔄</span> Adaptable</div>
+            <div class="strength-badge"><span>🚀</span> Self-Motivated</div>
+            <div class="strength-badge"><span>📚</span> Continuous Learner</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Academic Journey</span>
+        <h2 class="section-title">Edu<span class="gradient-text">cation</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item animate-on-scroll" id="edu-1">
+          <div class="timeline-dot">
+            <span>🎓</span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <span class="timeline-badge">Current</span>
+                <h3>B.Tech – Information Technology</h3>
+                <p class="timeline-institution">SNS College of Engineering</p>
+              </div>
+              <div class="timeline-year">2024 – Present</div>
+            </div>
+            <p class="timeline-desc">Pursuing Bachelor of Technology with a focus on Full Stack Development, Artificial Intelligence, Data Structures, DBMS, and Computer Networks.</p>
+            <div class="timeline-tags">
+              <span>Full Stack</span><span>AI/ML</span><span>DBMS</span><span>Networks</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll" id="edu-2">
+          <div class="timeline-dot">
+            <span>📘</span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3>Higher Secondary (HSC)</h3>
+                <p class="timeline-institution">Sindhu Matric Higher Secondary School</p>
+              </div>
+              <div class="timeline-year score-badge">83.83%</div>
+            </div>
+            <p class="timeline-desc">Completed Higher Secondary Certificate with distinction, building a strong foundation in sciences and mathematics.</p>
+          </div>
+        </div>
+        <div class="timeline-item animate-on-scroll" id="edu-3">
+          <div class="timeline-dot">
+            <span>📗</span>
+          </div>
+          <div class="timeline-card glass-card">
+            <div class="timeline-header">
+              <div>
+                <h3>SSLC</h3>
+                <p class="timeline-institution">Government Higher Secondary School</p>
+              </div>
+              <div class="timeline-year score-badge">83%</div>
+            </div>
+            <p class="timeline-desc">Completed secondary school education with strong academic performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I work with</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category glass-card animate-on-scroll" id="skill-lang">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip" data-level="90">
+              <span class="skill-icon">🐍</span>
+              <span class="skill-name">Python</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:90%"></div></div>
+            </div>
+            <div class="skill-chip" data-level="65">
+              <span class="skill-icon">☕</span>
+              <span class="skill-name">Java (Basics)</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:65%"></div></div>
+            </div>
+            <div class="skill-chip" data-level="85">
+              <span class="skill-icon">⚡</span>
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card animate-on-scroll" id="skill-frontend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip">
+              <span class="skill-icon">🏗️</span>
+              <span class="skill-name">HTML5</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:92%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">🎨</span>
+              <span class="skill-name">CSS3</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:88%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">🅱️</span>
+              <span class="skill-name">Bootstrap</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">📱</span>
+              <span class="skill-name">Responsive Design</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card animate-on-scroll" id="skill-db">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🗄️</span>
+            <h3>Database & Backend</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip">
+              <span class="skill-icon">🐬</span>
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:82%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">🌶️</span>
+              <span class="skill-name">Flask</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:78%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card animate-on-scroll" id="skill-tools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🔧</span>
+            <h3>Tools & Core Subjects</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-chip">
+              <span class="skill-icon">🐙</span>
+              <span class="skill-name">Git & GitHub</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:80%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">💼</span>
+              <span class="skill-name">VS Code</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:95%"></div></div>
+            </div>
+            <div class="skill-chip">
+              <span class="skill-icon">🌐</span>
+              <span class="skill-name">Leaflet Maps</span>
+              <div class="skill-bar"><div class="skill-fill" style="width:70%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech cloud -->
+      <div class="tech-cloud">
+        <div class="tech-pill">Data Structures</div>
+        <div class="tech-pill">DBMS</div>
+        <div class="tech-pill">Computer Networks</div>
+        <div class="tech-pill">OOP</div>
+        <div class="tech-pill">REST APIs</div>
+        <div class="tech-pill">IoT</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've built</span>
+        <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Major Project -->
+        <div class="project-card glass-card featured animate-on-scroll" id="project-restaurant">
+          <div class="project-badge">⭐ Major Project</div>
+          <div class="project-top">
+            <div class="project-icon-large">🍽️</div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="View Code" id="proj-restaurant-code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Smart Restaurant Finder</h3>
+          <p class="project-desc">A full-stack web application that helps users discover nearby restaurants with real-time information including live availability, menu updates, waiting time, parking availability, and interactive map integration.</p>
+          <div class="project-features">
+            <div class="feature-item"><span>📍</span> Map Integration</div>
+            <div class="feature-item"><span>⏱️</span> Live Wait Times</div>
+            <div class="feature-item"><span>🅿️</span> Parking Info</div>
+            <div class="feature-item"><span>⭐</span> Customer Reviews</div>
+            <div class="feature-item"><span>📊</span> Restaurant Dashboard</div>
+            <div class="feature-item"><span>🍕</span> Menu Updates</div>
+          </div>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+            <span>Python</span><span>Flask</span><span>MySQL</span><span>Leaflet Maps</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card glass-card animate-on-scroll" id="project-resume">
+          <div class="project-top">
+            <div class="project-icon-large">📄</div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="View Code" id="proj-resume-code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Resume Builder with Portfolio</h3>
+          <p class="project-desc">A web platform enabling students and job seekers to create professional resumes and showcase their portfolios with beautiful templates and PDF export.</p>
+          <div class="project-features">
+            <div class="feature-item"><span>📝</span> Resume Templates</div>
+            <div class="feature-item"><span>🌐</span> Portfolio Pages</div>
+            <div class="feature-item"><span>📥</span> Download PDF</div>
+            <div class="feature-item"><span>✨</span> User-Friendly UI</div>
+          </div>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Python</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card glass-card animate-on-scroll" id="project-event">
+          <div class="project-top">
+            <div class="project-icon-large">🎪</div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="View Code" id="proj-event-code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Event Registration & Management System</h3>
+          <p class="project-desc">A complete web application for managing college events with student registration, admin dashboard, and real-time status tracking.</p>
+          <div class="project-features">
+            <div class="feature-item"><span>👤</span> Student Registration</div>
+            <div class="feature-item"><span>⚙️</span> Admin Dashboard</div>
+            <div class="feature-item"><span>🎭</span> Event Management</div>
+            <div class="feature-item"><span>🔐</span> Authentication</div>
+          </div>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span><span>MySQL</span>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card glass-card animate-on-scroll" id="project-iot">
+          <div class="project-top">
+            <div class="project-icon-large">🌧️</div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="View Code" id="proj-iot-code">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Automatic Rain Sensing Window System</h3>
+          <p class="project-desc">An IoT-based smart system that automatically closes windows when rain is detected using sensors and automated motor control — protecting your home intelligently.</p>
+          <div class="project-features">
+            <div class="feature-item"><span>🌧️</span> Rain Detection</div>
+            <div class="feature-item"><span>⚙️</span> Auto Motor Control</div>
+            <div class="feature-item"><span>🏠</span> Water Protection</div>
+            <div class="feature-item"><span>💰</span> Low-cost Design</div>
+          </div>
+          <div class="project-tech">
+            <span>IoT</span><span>Sensors</span><span>Embedded Systems</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My journey so far</span>
+        <h2 class="section-title">Experi<span class="gradient-text">ence</span></h2>
+      </div>
+      <div class="experience-card glass-card">
+        <div class="exp-left">
+          <div class="exp-company-logo">
+            <span>🏢</span>
+          </div>
+          <div class="exp-timeline-line"></div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-header">
+            <div>
+              <div class="exp-badge">Internship</div>
+              <h3 class="exp-role">Full Stack Development Intern</h3>
+              <p class="exp-company">Web Development Company</p>
+            </div>
+            <div class="exp-duration">Internship</div>
+          </div>
+          <p class="exp-desc">Gained hands-on practical experience in developing real-world web applications. Worked on multiple web development projects spanning the full stack – from frontend design to backend API development.</p>
+          <div class="exp-skills">
+            <h4>Skills Gained:</h4>
+            <div class="exp-skill-grid">
+              <div class="exp-skill-item"><span>✅</span> HTML & CSS</div>
+              <div class="exp-skill-item"><span>✅</span> JavaScript</div>
+              <div class="exp-skill-item"><span>✅</span> Python</div>
+              <div class="exp-skill-item"><span>✅</span> Flask Framework</div>
+              <div class="exp-skill-item"><span>✅</span> MySQL</div>
+              <div class="exp-skill-item"><span>✅</span> Git Version Control</div>
+              <div class="exp-skill-item"><span>✅</span> Responsive Web Design</div>
+              <div class="exp-skill-item"><span>✅</span> Real-world Projects</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's work together</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <p class="contact-tagline">I'm open to internship opportunities, collaborative projects, and full-time roles. Feel free to reach out!</p>
+          <div class="contact-cards">
+            <a href="mailto:sankar.s.it.2024@snsce.ac.in" class="contact-card glass-card" id="contact-email">
+              <div class="contact-card-icon">📧</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Email</span>
+                <span class="contact-card-value">sankar.s.it.2024@snsce.ac.in</span>
+              </div>
+              <div class="contact-card-arrow">→</div>
+            </a>
+            <a href="tel:+917904801518" class="contact-card glass-card" id="contact-phone">
+              <div class="contact-card-icon">📱</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Phone</span>
+                <span class="contact-card-value">+91 7904801518</span>
+              </div>
+              <div class="contact-card-arrow">→</div>
+            </a>
+            <div class="contact-card glass-card" id="contact-location">
+              <div class="contact-card-icon">📍</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">Location</span>
+                <span class="contact-card-value">Tamil Nadu, India</span>
+              </div>
+            </div>
+            <a href="https://www.linkedin.com/in/s-sankara-narayanan-592671332" target="_blank" rel="noopener noreferrer" class="contact-card glass-card linkedin-card" id="contact-linkedin">
+              <div class="contact-card-icon">🔗</div>
+              <div class="contact-card-content">
+                <span class="contact-card-label">LinkedIn</span>
+                <span class="contact-card-value">s-sankara-narayanan</span>
+              </div>
+              <div class="contact-card-arrow">→</div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrap">
+          <form class="contact-form glass-card" id="contact-form">
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="form-name">Your Name</label>
+              <input type="text" id="form-name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="form-email">Your Email</label>
+              <input type="email" id="form-email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="form-subject">Subject</label>
+              <input type="text" id="form-subject" placeholder="Internship Opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="form-message">Message</label>
+              <textarea id="form-message" rows="4" placeholder="Hi Sankara, I'd like to discuss..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="form-submit">
+              <span>Send Message</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-content">
+        <a href="#hero" class="footer-logo">
+          <span class="logo-bracket">&lt;</span>SN<span class="logo-bracket">/&gt;</span>
+        </a>
+        <blockquote class="footer-quote">
+          "Learning never stops. Every project is an opportunity to build something meaningful."
+        </blockquote>
+        <div class="footer-links">
+          <a href="#about" id="footer-about">About</a>
+          <a href="#skills" id="footer-skills">Skills</a>
+          <a href="#projects" id="footer-projects">Projects</a>
+          <a href="#contact" id="footer-contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/s-sankara-narayanan-592671332" target="_blank" rel="noopener noreferrer" id="footer-linkedin" class="social-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="mailto:sankar.s.it.2024@snsce.ac.in" id="footer-email" class="social-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+        <p class="footer-copy">© 2026 Sankara Narayanan S. Crafted with 💜 & Code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast-notification">
+    <span class="toast-icon">✅</span>
+    <span class="toast-msg" id="toast-msg">Message sent successfully!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

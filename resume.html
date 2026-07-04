@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sankara Narayanan S — Resume</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Outfit', sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      background: white;
+      min-height: 100vh;
+      padding: 48px 56px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.08);
+    }
+    /* Header */
+    .resume-header {
+      border-bottom: 2px solid #8b5cf6;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    .name { font-size: 2rem; font-weight: 800; color: #1e293b; }
+    .role { font-size: 1rem; font-weight: 500; color: #8b5cf6; margin: 4px 0 12px; }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: #475569;
+    }
+    .contact-row a { color: #8b5cf6; text-decoration: none; }
+    /* Sections */
+    .section { margin-bottom: 24px; }
+    .section-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #8b5cf6;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #e2e8f0;
+      margin-bottom: 14px;
+    }
+    /* Education & Experience items */
+    .item { margin-bottom: 16px; }
+    .item-header { display: flex; justify-content: space-between; align-items: baseline; }
+    .item-title { font-size: 0.95rem; font-weight: 700; }
+    .item-sub { font-size: 0.85rem; color: #64748b; }
+    .item-date { font-size: 0.8rem; color: #94a3b8; white-space: nowrap; }
+    .item-desc { font-size: 0.85rem; color: #475569; margin-top: 4px; }
+    /* Skills */
+    .skills-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill-tag {
+      padding: 4px 12px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      border-radius: 50px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #334155;
+    }
+    /* Projects */
+    .project-item { margin-bottom: 18px; }
+    .project-name { font-weight: 700; font-size: 0.92rem; }
+    .project-tech { font-size: 0.78rem; color: #8b5cf6; font-weight: 500; margin: 2px 0; }
+    .project-desc { font-size: 0.83rem; color: #475569; }
+    ul { padding-left: 16px; }
+    ul li { font-size: 0.83rem; color: #475569; margin-bottom: 2px; }
+    /* Print */
+    @media print {
+      body { background: white; }
+      .page { box-shadow: none; padding: 24px 32px; }
+    }
+    @media screen {
+      .print-btn {
+        position: fixed;
+        top: 20px; right: 20px;
+        padding: 10px 22px;
+        background: #8b5cf6;
+        color: white;
+        border: none;
+        border-radius: 50px;
+        font-family: 'Outfit', sans-serif;
+        font-size: 0.9rem;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 4px 16px rgba(139,92,246,0.4);
+      }
+    }
+  </style>
+</head>
+<body>
+  <button class="print-btn" onclick="window.print()">⬇ Save as PDF</button>
+  <div class="page">
+    <!-- Header -->
+    <div class="resume-header">
+      <div class="name">Sankara Narayanan S</div>
+      <div class="role">B.Tech Information Technology Student | Full Stack Web Developer | AI Enthusiast</div>
+      <div class="contact-row">
+        <span>📧 <a href="mailto:sankar.s.it.2024@snsce.ac.in">sankar.s.it.2024@snsce.ac.in</a></span>
+        <span>📱 +91 7904801518</span>
+        <span>📍 Tamil Nadu, India</span>
+        <span>🔗 <a href="https://www.linkedin.com/in/s-sankara-narayanan-592671332" target="_blank">LinkedIn</a></span>
+      </div>
+    </div>
+
+    <!-- Objective -->
+    <div class="section">
+      <div class="section-title">Career Objective</div>
+      <p style="font-size:0.88rem;color:#475569;">
+        To secure a Software Engineer role in a leading Product-Based Company where I can build scalable applications, 
+        enhance my development skills, and contribute to innovative technology solutions.
+      </p>
+    </div>
+
+    <!-- Education -->
+    <div class="section">
+      <div class="section-title">Education</div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <div class="item-title">B.Tech – Information Technology</div>
+            <div class="item-sub">SNS College of Engineering</div>
+          </div>
+          <div class="item-date">2024 – Present</div>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <div class="item-title">Higher Secondary Certificate (HSC)</div>
+            <div class="item-sub">Sindhu Matric Higher Secondary School</div>
+          </div>
+          <div class="item-date">83.83%</div>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <div class="item-title">SSLC</div>
+            <div class="item-sub">Government Higher Secondary School</div>
+          </div>
+          <div class="item-date">83%</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-grid">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Java (Basics)</span>
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">Bootstrap</span>
+        <span class="skill-tag">Flask</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">Git & GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Leaflet Maps</span>
+        <span class="skill-tag">Responsive Design</span>
+        <span class="skill-tag">Data Structures</span>
+        <span class="skill-tag">DBMS</span>
+        <span class="skill-tag">Computer Networks</span>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="section">
+      <div class="section-title">Projects</div>
+      <div class="project-item">
+        <div class="project-name">Smart Restaurant Finder (Major Project)</div>
+        <div class="project-tech">HTML · CSS · Bootstrap · JavaScript · Python · Flask · MySQL · Leaflet Maps</div>
+        <div class="project-desc">Web app for discovering nearby restaurants with live availability, menu updates, wait times, parking info, customer reviews, and map integration with a restaurant dashboard.</div>
+      </div>
+      <div class="project-item">
+        <div class="project-name">Resume Builder with Portfolio</div>
+        <div class="project-tech">HTML · CSS · JavaScript · Python · MySQL</div>
+        <div class="project-desc">Platform for students and job seekers to create professional resumes with templates, portfolio pages, and PDF download functionality.</div>
+      </div>
+      <div class="project-item">
+        <div class="project-name">Event Registration and Management System</div>
+        <div class="project-tech">HTML · CSS · Bootstrap · JavaScript · MySQL</div>
+        <div class="project-desc">Full web application managing college events with student registration, admin dashboard, event management, and user authentication.</div>
+      </div>
+      <div class="project-item">
+        <div class="project-name">Automatic Rain Sensing Window System</div>
+        <div class="project-tech">IoT · Sensors · Embedded Systems</div>
+        <div class="project-desc">IoT-based smart system that automatically closes windows upon rain detection using sensors and automated motor control.</div>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <div class="section">
+      <div class="section-title">Experience</div>
+      <div class="item">
+        <div class="item-header">
+          <div>
+            <div class="item-title">Full Stack Development Intern</div>
+            <div class="item-sub">Web Development Company</div>
+          </div>
+          <div class="item-date">Internship</div>
+        </div>
+        <div class="item-desc">
+          <ul>
+            <li>Developed real-world web applications covering the full development lifecycle</li>
+            <li>Built responsive UIs with HTML, CSS, Bootstrap, and JavaScript</li>
+            <li>Created RESTful backend APIs using Python and Flask with MySQL database</li>
+            <li>Practiced version control workflows using Git and GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Strengths -->
+    <div class="section">
+      <div class="section-title">Strengths</div>
+      <div class="skills-grid">
+        <span class="skill-tag">⚡ Quick Learner</span>
+        <span class="skill-tag">🧩 Problem Solver</span>
+        <span class="skill-tag">🤝 Team Player</span>
+        <span class="skill-tag">🔄 Adaptable</span>
+        <span class="skill-tag">🚀 Self-Motivated</span>
+        <span class="skill-tag">📚 Continuous Learner</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
